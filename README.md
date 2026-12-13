@@ -24,7 +24,7 @@ Saved, repeatable AI flows for Claude Code: agents, Node scripts, approvals and 
 </td>
 </tr>
 <tr>
-<td width="45%" valign="top"><a href="https://github.com/yirasso/claudify-mod"><img src="https://raw.githubusercontent.com/yirasso/claudify-mod/main/docs/band.png" alt="The Claudify band above the Claude Code prompt: Start Project, Install deps and Update Graph on the left; status dots, the 5-hour and weekly limit bars and quick buttons on the right" width="100%"></a></td>
+<td width="45%" valign="top"><a href="https://github.com/yirasso/claudify-mod"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yirasso/claudify-mod/main/docs/band-dark.png"><img src="https://raw.githubusercontent.com/yirasso/claudify-mod/main/docs/band-light.png" alt="The Claudify band above the Claude Code prompt: status dots on the left; the 5-hour and weekly limit bars and quick buttons on the right" width="100%"></picture></a></td>
 <td valign="top">
 
 ### [Claudify](https://github.com/yirasso/claudify-mod)
@@ -74,6 +74,56 @@ A third-person arcade police-pursuit survival game for desktop browsers, built w
 <img src="https://img.shields.io/badge/License-None-lightgrey?style=flat-square" alt="License: none">
 
 A first-person parkour speedrunning game for desktop browsers, built with HTML5, JavaScript and Three.js.
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### Magistra
+
+<img src="https://img.shields.io/badge/Private-6e7681?style=flat-square" alt="Private">
+<img src="https://img.shields.io/badge/License-None-lightgrey?style=flat-square" alt="License: none">
+
+A desktop study partner for students. Tell it what you need to learn and by when: it maps the concepts between you and the goal, measures what you already know, teaches the next one a small step at a time and plans the days until the exam. Local-first, built with Tauri, Rust and React.
+
+</td>
+</tr>
+<tr>
+<td width="45%" valign="top"><img src="projects/liteos.png" alt="Bar chart, stock Windows 11 against LiteOS on a 4 GB test VM: memory at boot 2.5 GB against about 1.6 GB, processes 150 against about 75, running services 97 against about 70, scheduled tasks 216 against about 118" width="100%"></td>
+<td valign="top">
+
+### LiteOS
+
+<img src="https://img.shields.io/badge/Private-6e7681?style=flat-square" alt="Private">
+<img src="https://img.shields.io/badge/License-None-lightgrey?style=flat-square" alt="License: none">
+
+A Windows 11 optimisation tool focused on gaming. It runs on top of a fresh, fully updated Windows 11 and makes it lighter, more private and faster, without replacing the system or the Windows shell and without bypassing Windows protections.
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### Nau
+
+<img src="https://img.shields.io/badge/Private-6e7681?style=flat-square" alt="Private">
+<img src="https://img.shields.io/badge/License-None-lightgrey?style=flat-square" alt="License: none">
+
+A personal platform to run my businesses, in the style of the Shopify admin. It finds potential clients with Claude Code, scores them, follows each one to a deal and has a chat with the AI about the data. Built with Electron, React and TypeScript.
+
+</td>
+</tr>
+<tr>
+<td width="45%" valign="top"><img src="projects/senti.png" alt="The Senti design system: the senti wordmark, DM Serif titles such as "How are you today?" and "Feeling grateful", and a warm palette from cream and clay to rust, sage, sky, lavender and ink" width="100%"></td>
+<td valign="top">
+
+### Senti
+
+<img src="https://img.shields.io/badge/Private-6e7681?style=flat-square" alt="Private">
+<img src="https://img.shields.io/badge/License-None-lightgrey?style=flat-square" alt="License: none">
+
+A minimalist emotional wellness app for iOS and Android: no forms, no surveys, just tap how you feel. Your history comes back as a physics-based landscape of bubbles, one per emotion, sized by how often you felt it. Built with React Native (Expo) and Firebase.
 
 </td>
 </tr>
